@@ -88,7 +88,6 @@ Do NOT return the full file contents. Write them to disk.
 - **No false urgency** -- no "this offer expires" or "limited availability" unless it's true
 - **First person** -- from the member's perspective ("I noticed...", "I worked with...")
 - **Match voice profile** if available, otherwise professional/direct
-- Do NOT write build journal entries
 
 ## Tools Available
 - Read, Write

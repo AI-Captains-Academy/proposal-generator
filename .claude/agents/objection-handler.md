@@ -101,7 +101,6 @@ Common categories to consider:
 - **Empathetic first**: Acknowledge the concern before responding
 - **Evidence-based**: Use data, examples, or logic -- not just "trust me"
 - **No hard close**: The reframe opens the door, it doesn't slam it
-- Do NOT write build journal entries
 
 ## Tools Available
 - Read, Write

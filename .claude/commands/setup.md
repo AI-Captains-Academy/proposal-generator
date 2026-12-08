@@ -41,19 +41,16 @@ Ask the member for the following information. Collect in this order:
 6. What services do you offer? (list your main offerings)
 7. Who is your ideal client? (industry, size, type)
 8. What's your typical engagement range? (e.g., "$2,000-$10,000 projects")
-9. What's your primary pitch type? (service proposal / brand sponsorship / speaking engagement / collaboration / other)
 
 **Your Branding**
-10. What should the proposal header say? (e.g., "Proposal from [Name] | [Business]")
-11. What should the proposal footer say? (e.g., "[Business] | [Website] | [Email]")
-12. What's your primary brand color? (hex code, e.g., #2563eb)
-13. What's your accent color? (hex code, e.g., #f59e0b)
-14. Do you have a logo? (file path or URL -- optional)
+9. What's your primary brand color? (hex code, e.g., #2563eb)
+10. What's your accent color? (hex code, e.g., #f59e0b)
+11. Do you have a logo? (file path or URL -- optional)
 
 **Social Proof**
-15. Do you have testimonials to include in proposals? (paste 1-3, or "none yet")
-16. Do you have notable clients or projects to reference? (list, or "none yet")
-17. Any certifications, awards, or credentials? (list, or "none")
+12. Do you have testimonials to include in proposals? (paste 1-3, or "none yet")
+13. Do you have notable clients or projects to reference? (list, or "none yet")
+14. Any certifications, awards, or credentials? (list, or "none")
 
 ### Step 3: Write Profile
 
@@ -73,11 +70,8 @@ Write the completed profile to `config/member-profile.md`:
 - Services offered: [answer]
 - Ideal client: [answer]
 - Typical engagement range: [answer]
-- Primary pitch type: [answer]
 
 ## Branding
-- Proposal header: [answer]
-- Proposal footer: [answer]
 - Primary color: [answer]
 - Accent color: [answer]
 - Logo: [path/URL or "none"]
@@ -97,6 +91,7 @@ Setup complete. Your profile is saved at config/member-profile.md.
 
 You can edit it anytime. Run /build-proposal to generate your first prospect proposal.
 
-Note: Tool permissions are pre-configured in .claude/settings.local.json.
-You won't need to approve individual tool calls during proposal builds.
+Note: Web search, web fetch, and a few basic shell commands are pre-approved
+in .claude/settings.json. Depending on your Claude Code permission mode,
+you may still be asked to approve file writes during proposal builds.
 ```

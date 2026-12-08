@@ -18,7 +18,6 @@ Follow the Context Engineering rules in CLAUDE.md:
 
 - **Before first proposal**: Build a voice profile so proposals sound like you from the start
 - **For consistency**: Establish a persistent voice that carries across all proposals
-- **During `/setup`**: Optional step to pre-configure a voice profile
 
 ## Pipeline
 

@@ -128,7 +128,6 @@ You are observing a website, not auditing their operations. Use accurate confide
 - Do NOT fabricate details, revenue estimates, or team sizes
 - Focus research on areas relevant to what the member is pitching
 - The "Notes for Downstream Agents" section is for internal use, not for the prospect
-- Do NOT write build journal entries
 
 ## Tools Available
 - Read, Write, WebFetch, WebSearch

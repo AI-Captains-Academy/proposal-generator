@@ -6,15 +6,24 @@ Built for the "I already did the work" sales motion: research the prospect, buil
 
 ## Requirements
 
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) CLI installed and configured
+- [Claude Code](https://code.claude.com/docs/en/setup) CLI installed and configured
+- [Git](https://git-scm.com/downloads), to copy the rig
 
 ## Setup
 
-1. Clone this repo
-2. Open the `proposal-generator/` directory in Claude Code
-3. Run `/setup` to configure your branding, services, and social proof
-4. (Optional) Run `/voice` to pre-build a voice profile from your writing samples
-5. Run `/build-proposal` to generate your first prospect proposal
+Copy the rig and open it in Claude Code:
+
+```bash
+git clone https://github.com/AI-Captains-Academy/proposal-generator.git
+cd proposal-generator
+claude
+```
+
+Then:
+
+1. Run `/setup` to configure your branding, services, and social proof
+2. (Optional) Run `/voice` to pre-build a voice profile from your writing samples
+3. Run `/build-proposal` to generate your first prospect proposal
 
 ## Usage
 
@@ -40,7 +49,7 @@ The rig runs a 10-agent pipeline:
 7. **Follow-Up Writer** -- writes a 3-email follow-up sequence: Day 2, 5, 10 (full mode only)
 8. **Cover Letter Writer** -- writes a personalized cold email (150-250 words, 3 subject lines)
 9. **Design Reviewer** -- reviews proposal and deck HTML for layout, print quality, and design brief adherence
-10. **Quality Reviewer** -- validates all output for quality, consistency, and completeness
+10. **Quality Reviewer** -- validates all output for quality, consistency, and completeness (full mode only)
 
 Output lands in `output/<prospect-slug>/`.
 
@@ -71,6 +80,7 @@ output/<prospect-slug>/
 
 ```
 output/<prospect-slug>/
+  README.md                       # File list + next steps
   plan.md                         # Proposal plan (mode: light)
   research/
     prospect-brief.md             # Prospect analysis
@@ -85,6 +95,8 @@ output/<prospect-slug>/
 ```
 
 Light mode runs research + structure + design + one-page proposal, then produces a cold email. Send the email with the proposal attached, run full mode if the prospect responds.
+
+Full mode for the same prospect starts fresh: it repeats the research and writes the multi-page proposal over `proposal/proposal.html`. To keep the one-page version and the prices you typed into it, save your PDF or copy the prospect's folder first.
 
 ## How the Sales Motion Works
 
@@ -103,12 +115,12 @@ This is proof-of-work selling. You don't pitch "I can help you" -- you send them
 - **Pricing is always placeholders** -- the rig never suggests actual dollar amounts. You fill in your own prices before sending.
 - **Proposals are member-branded** -- the proposal carries YOUR brand (colors, logo, business name), not the prospect's.
 - **Pitch deck is standalone HTML** -- arrow key navigation, no framework dependencies. Works in any browser.
-- **Print-friendly** -- all HTML output includes `@media print` CSS for clean PDF generation.
+- **Print-friendly** -- the proposal HTML includes `@media print` CSS for clean PDF generation.
 - **Voice-matched** -- if you run `/voice` first, proposals will match your natural writing tone.
 
 ## Configuration
 
-Your settings live in `config/member-profile.md`. Run `/setup` to configure, or edit directly.
+Your settings live in `config/member-profile.md`. `/setup` creates this file. Run `/setup` to configure, or edit the file directly.
 
 ## Commands
 
