@@ -30,7 +30,7 @@ Members use the output to close deals with the "I already did the work" motion: 
 | **Follow-Up Writer** | Writes 3-email follow-up sequence (Day 2, Day 5, Day 10) | Phase 5 of /build-proposal (full mode only) |
 | **Cover Letter Writer** | Writes personalized cold email from member to prospect | Phase 5.5/L of /build-proposal |
 | **Design Reviewer** | Reviews proposal HTML + deck HTML for layout quality, responsiveness, print quality | Phase 5.7 of /build-proposal |
-| **Quality Reviewer** | **GATE**: Validates all output for quality, consistency, completeness | Phase 6 of /build-proposal (mandatory) |
+| **Quality Reviewer** | **GATE**: Validates all output for quality, consistency, completeness | Phase 6 of /build-proposal (full mode only, mandatory) |
 
 ## Context Engineering (CRITICAL)
 
@@ -81,12 +81,12 @@ Task tool with all that content pasted  <- doubled context usage
 ## Workflow: /build-proposal
 
 ### Phase 1: Input & Planning (MANDATORY)
-1. Read `config/member-profile.md` for member branding/services
+1. Read `config/member-profile.md` for member branding/services. If it does not exist, tell the user to run `/setup` first and stop.
 2. Collect: prospect business name, prospect URL, what you're pitching (service/collaboration/speaking/sponsorship), any notes about the prospect
 3. **Ask: "Light mode or full mode?"**
    - **Light**: One-page proposal + cold email. Faster, fewer tokens. Good for initial outreach.
    - **Full**: Complete proposal package with pitch deck, objection handling, follow-ups. Good for closing deals.
-4. Create output directory: `output/<prospect-slug>/` with subdirs (research/, strategy/, proposal/, deck/, sales/)
+4. Create output directory: `output/<prospect-slug>/` with subdirs (research/, strategy/, design/, proposal/, deck/, sales/)
 5. Present plan to user, wait for approval
 6. Save plan to `output/<prospect-slug>/plan.md` (include mode: light/full)
 
@@ -232,6 +232,7 @@ output/<prospect-slug>/
 ### Light Mode Output
 ```
 output/<prospect-slug>/
+  README.md
   plan.md
   research/
     prospect-brief.md
@@ -260,7 +261,7 @@ output/<prospect-slug>/
 | What | Where |
 |------|-------|
 | This file (orchestration hub) | `CLAUDE.md` |
-| Settings | `.claude/settings.local.json` |
+| Settings | `.claude/settings.json` |
 | Commands | `.claude/commands/build-proposal.md`, `setup.md`, `voice.md` |
 | Agents | `.claude/agents/prospect-researcher.md`, `offer-architect.md`, `front-end-designer.md`, `proposal-writer.md`, `deck-builder.md`, `objection-handler.md`, `follow-up-writer.md`, `cover-letter-writer.md`, `design-reviewer.md`, `quality-reviewer.md` |
 | Skills | `.claude/skills/prospect-research/`, `proposal-design/`, `pitch-deck-design/`, `objection-handling/`, `qas-checklist/` |

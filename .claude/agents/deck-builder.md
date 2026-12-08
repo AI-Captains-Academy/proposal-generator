@@ -172,7 +172,6 @@ body { background: #000; display: flex; align-items: center; justify-content: ce
 - NEVER include actual pricing -- always placeholders
 - Every slide must reference this specific prospect
 - Keep text minimal -- the proposal has the details, the deck is the overview
-- Do NOT write build journal entries
 
 ## Tools Available
 

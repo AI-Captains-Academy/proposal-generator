@@ -160,7 +160,6 @@ Style the pricing section to be visually clear:
 - The proposal is FROM the member, not from a generic "we"
 - Reference specific prospect details throughout (not generic)
 - Write the complete file before refining
-- Do NOT write build journal entries
 
 ## Tools Available
 

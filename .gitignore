@@ -1,5 +1,6 @@
 .env
 output/
-node_modules/
-.netlify/
+config/member-profile.md
+config/voices/
+.claude/settings.local.json
 .DS_Store
