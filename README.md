@@ -129,3 +129,7 @@ Your settings live in `config/member-profile.md`. `/setup` creates this file. Ru
 | `/setup` | Configure your branding, services, and social proof |
 | `/voice` | (Optional) Pre-build a voice profile from your writing samples |
 | `/build-proposal` | Generate a proposal for a prospect |
+
+## Credits
+
+Inspired by the [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) pattern by Bybren LLC.
